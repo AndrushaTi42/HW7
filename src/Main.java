@@ -3,13 +3,13 @@ void main() {
     System.out.println("Задание №1");
 
 
-    int firstFriday = 5;
-    for (int i = 0; i < 31; i++) {
+    int firstFriday = 4;
+    for (int i = 0; i < 30; i++) {
         if (i % 7 == 0) {
             System.out.println("Сегодня пятница, " + firstFriday + " число. Необходимо подготовить отчет.");
         }
         firstFriday++;
-        if (firstFriday == 31) {
+        if (firstFriday > 31) {
             break;
         }
     }
